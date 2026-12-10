@@ -7,7 +7,7 @@
 
 Cursando **Análise e Desenvolvimento de Sistemas** e em transição de carreira para desenvolvimento.
 Ao longo de 10 anos em software corporativo, trabalhei com diagnóstico técnico, bancos de dados e
-automação de processos — hoje aplico isso em projetos próprios com JavaScript, Node.js e Inteligência Artificial.
+automação de processos - hoje aplico isso em projetos próprios com JavaScript, Node.js e Inteligência Artificial.
 
 ---
 
